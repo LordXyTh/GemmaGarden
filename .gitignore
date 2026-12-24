@@ -1,0 +1,9 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+build/
+llama.cpp/
+llama-ios-build/
+llama-ios-output/
+*.gguf
+*.tflite

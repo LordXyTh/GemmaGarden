@@ -1,0 +1,706 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B32549872F87B48A0057E1CA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B32549862F87B48A0057E1CA /* Assets.xcassets */; };
+		B32549D02F87B4C00057E1CA /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = B32549AE2F87B4C00057E1CA /* README.md */; };
+		B3254A1E2F87CA110057E1CA /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B3254A1D2F87CA110057E1CA /* Metal.framework */; };
+		B3254A202F87CA1C0057E1CA /* MetalKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B3254A1F2F87CA1C0057E1CA /* MetalKit.framework */; };
+		B3254A222F87CA250057E1CA /* Accelerate.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B3254A212F87CA250057E1CA /* Accelerate.framework */; };
+		B3254A2C2F87CA5C0057E1CA /* libcpp-httplib.a in Frameworks */ = {isa = PBXBuildFile; fileRef = B3254A232F87CA5C0057E1CA /* libcpp-httplib.a */; };
+		B3254A2D2F87CA5C0057E1CA /* libggml-blas.a in Frameworks */ = {isa = PBXBuildFile; fileRef = B3254A242F87CA5C0057E1CA /* libggml-blas.a */; };
+		B3254A2E2F87CA5C0057E1CA /* libggml-cpu.a in Frameworks */ = {isa = PBXBuildFile; fileRef = B3254A252F87CA5C0057E1CA /* libggml-cpu.a */; };
+		B3254A2F2F87CA5C0057E1CA /* libcommon.a in Frameworks */ = {isa = PBXBuildFile; fileRef = B3254A262F87CA5C0057E1CA /* libcommon.a */; };
+		B3254A302F87CA5C0057E1CA /* libggml-base.a in Frameworks */ = {isa = PBXBuildFile; fileRef = B3254A272F87CA5C0057E1CA /* libggml-base.a */; };
+		B3254A312F87CA5C0057E1CA /* libggml.a in Frameworks */ = {isa = PBXBuildFile; fileRef = B3254A282F87CA5C0057E1CA /* libggml.a */; };
+		B3254A322F87CA5C0057E1CA /* libggml-metal.a in Frameworks */ = {isa = PBXBuildFile; fileRef = B3254A292F87CA5C0057E1CA /* libggml-metal.a */; };
+		B3254A332F87CA5C0057E1CA /* libmtmd.a in Frameworks */ = {isa = PBXBuildFile; fileRef = B3254A2A2F87CA5C0057E1CA /* libmtmd.a */; };
+		B3254A342F87CA5C0057E1CA /* libllama.a in Frameworks */ = {isa = PBXBuildFile; fileRef = B3254A2B2F87CA5C0057E1CA /* libllama.a */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B325498D2F87B48A0057E1CA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B32549752F87B4890057E1CA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B325497C2F87B4890057E1CA;
+			remoteInfo = GemmaGarden;
+		};
+		B32549972F87B48A0057E1CA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B32549752F87B4890057E1CA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B325497C2F87B4890057E1CA;
+			remoteInfo = GemmaGarden;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B325497D2F87B4890057E1CA /* GemmaGarden.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GemmaGarden.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B32549862F87B48A0057E1CA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B325498C2F87B48A0057E1CA /* GemmaGardenTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GemmaGardenTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B32549962F87B48A0057E1CA /* GemmaGardenUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GemmaGardenUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B32549AE2F87B4C00057E1CA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		B3254A1D2F87CA110057E1CA /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+		B3254A1F2F87CA1C0057E1CA /* MetalKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MetalKit.framework; path = System/Library/Frameworks/MetalKit.framework; sourceTree = SDKROOT; };
+		B3254A212F87CA250057E1CA /* Accelerate.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Accelerate.framework; path = System/Library/Frameworks/Accelerate.framework; sourceTree = SDKROOT; };
+		B3254A232F87CA5C0057E1CA /* libcpp-httplib.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = "libcpp-httplib.a"; path = "llama-ios-output/lib/libcpp-httplib.a"; sourceTree = "<group>"; };
+		B3254A242F87CA5C0057E1CA /* libggml-blas.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = "libggml-blas.a"; path = "llama-ios-output/lib/libggml-blas.a"; sourceTree = "<group>"; };
+		B3254A252F87CA5C0057E1CA /* libggml-cpu.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = "libggml-cpu.a"; path = "llama-ios-output/lib/libggml-cpu.a"; sourceTree = "<group>"; };
+		B3254A262F87CA5C0057E1CA /* libcommon.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libcommon.a; path = "llama-ios-output/lib/libcommon.a"; sourceTree = "<group>"; };
+		B3254A272F87CA5C0057E1CA /* libggml-base.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = "libggml-base.a"; path = "llama-ios-output/lib/libggml-base.a"; sourceTree = "<group>"; };
+		B3254A282F87CA5C0057E1CA /* libggml.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libggml.a; path = "llama-ios-output/lib/libggml.a"; sourceTree = "<group>"; };
+		B3254A292F87CA5C0057E1CA /* libggml-metal.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = "libggml-metal.a"; path = "llama-ios-output/lib/libggml-metal.a"; sourceTree = "<group>"; };
+		B3254A2A2F87CA5C0057E1CA /* libmtmd.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libmtmd.a; path = "llama-ios-output/lib/libmtmd.a"; sourceTree = "<group>"; };
+		B3254A2B2F87CA5C0057E1CA /* libllama.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libllama.a; path = "llama-ios-output/lib/libllama.a"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		B32549F62F87B70B0057E1CA /* Exceptions for "GemmaGarden" folder in "GemmaGarden" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = B325497C2F87B4890057E1CA /* GemmaGarden */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B325497F2F87B4890057E1CA /* GemmaGarden */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				B32549F62F87B70B0057E1CA /* Exceptions for "GemmaGarden" folder in "GemmaGarden" target */,
+			);
+			path = GemmaGarden;
+			sourceTree = "<group>";
+		};
+		B325498F2F87B48A0057E1CA /* GemmaGardenTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GemmaGardenTests;
+			sourceTree = "<group>";
+		};
+		B32549992F87B48A0057E1CA /* GemmaGardenUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GemmaGardenUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B325497A2F87B4890057E1CA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B3254A222F87CA250057E1CA /* Accelerate.framework in Frameworks */,
+				B3254A1E2F87CA110057E1CA /* Metal.framework in Frameworks */,
+				B3254A2C2F87CA5C0057E1CA /* libcpp-httplib.a in Frameworks */,
+				B3254A2D2F87CA5C0057E1CA /* libggml-blas.a in Frameworks */,
+				B3254A2E2F87CA5C0057E1CA /* libggml-cpu.a in Frameworks */,
+				B3254A2F2F87CA5C0057E1CA /* libcommon.a in Frameworks */,
+				B3254A302F87CA5C0057E1CA /* libggml-base.a in Frameworks */,
+				B3254A312F87CA5C0057E1CA /* libggml.a in Frameworks */,
+				B3254A322F87CA5C0057E1CA /* libggml-metal.a in Frameworks */,
+				B3254A332F87CA5C0057E1CA /* libmtmd.a in Frameworks */,
+				B3254A342F87CA5C0057E1CA /* libllama.a in Frameworks */,
+				B3254A202F87CA1C0057E1CA /* MetalKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B32549892F87B48A0057E1CA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B32549932F87B48A0057E1CA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B32549742F87B4890057E1CA = {
+			isa = PBXGroup;
+			children = (
+				B325497F2F87B4890057E1CA /* GemmaGarden */,
+				B325498F2F87B48A0057E1CA /* GemmaGardenTests */,
+				B32549992F87B48A0057E1CA /* GemmaGardenUITests */,
+				B325497E2F87B4890057E1CA /* Products */,
+				B32549862F87B48A0057E1CA /* Assets.xcassets */,
+				B32549AE2F87B4C00057E1CA /* README.md */,
+				B3254A1C2F87CA110057E1CA /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		B325497E2F87B4890057E1CA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B325497D2F87B4890057E1CA /* GemmaGarden.app */,
+				B325498C2F87B48A0057E1CA /* GemmaGardenTests.xctest */,
+				B32549962F87B48A0057E1CA /* GemmaGardenUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B3254A1C2F87CA110057E1CA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B3254A262F87CA5C0057E1CA /* libcommon.a */,
+				B3254A232F87CA5C0057E1CA /* libcpp-httplib.a */,
+				B3254A282F87CA5C0057E1CA /* libggml.a */,
+				B3254A272F87CA5C0057E1CA /* libggml-base.a */,
+				B3254A242F87CA5C0057E1CA /* libggml-blas.a */,
+				B3254A252F87CA5C0057E1CA /* libggml-cpu.a */,
+				B3254A292F87CA5C0057E1CA /* libggml-metal.a */,
+				B3254A2B2F87CA5C0057E1CA /* libllama.a */,
+				B3254A2A2F87CA5C0057E1CA /* libmtmd.a */,
+				B3254A212F87CA250057E1CA /* Accelerate.framework */,
+				B3254A1F2F87CA1C0057E1CA /* MetalKit.framework */,
+				B3254A1D2F87CA110057E1CA /* Metal.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B325497C2F87B4890057E1CA /* GemmaGarden */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B32549A02F87B48A0057E1CA /* Build configuration list for PBXNativeTarget "GemmaGarden" */;
+			buildPhases = (
+				B32549792F87B4890057E1CA /* Sources */,
+				B325497A2F87B4890057E1CA /* Frameworks */,
+				B325497B2F87B4890057E1CA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B325497F2F87B4890057E1CA /* GemmaGarden */,
+			);
+			name = GemmaGarden;
+			packageProductDependencies = (
+			);
+			productName = GemmaGarden;
+			productReference = B325497D2F87B4890057E1CA /* GemmaGarden.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B325498B2F87B48A0057E1CA /* GemmaGardenTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B32549A32F87B48A0057E1CA /* Build configuration list for PBXNativeTarget "GemmaGardenTests" */;
+			buildPhases = (
+				B32549882F87B48A0057E1CA /* Sources */,
+				B32549892F87B48A0057E1CA /* Frameworks */,
+				B325498A2F87B48A0057E1CA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B325498E2F87B48A0057E1CA /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B325498F2F87B48A0057E1CA /* GemmaGardenTests */,
+			);
+			name = GemmaGardenTests;
+			packageProductDependencies = (
+			);
+			productName = GemmaGardenTests;
+			productReference = B325498C2F87B48A0057E1CA /* GemmaGardenTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B32549952F87B48A0057E1CA /* GemmaGardenUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B32549A62F87B48A0057E1CA /* Build configuration list for PBXNativeTarget "GemmaGardenUITests" */;
+			buildPhases = (
+				B32549922F87B48A0057E1CA /* Sources */,
+				B32549932F87B48A0057E1CA /* Frameworks */,
+				B32549942F87B48A0057E1CA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B32549982F87B48A0057E1CA /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B32549992F87B48A0057E1CA /* GemmaGardenUITests */,
+			);
+			name = GemmaGardenUITests;
+			packageProductDependencies = (
+			);
+			productName = GemmaGardenUITests;
+			productReference = B32549962F87B48A0057E1CA /* GemmaGardenUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B32549752F87B4890057E1CA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					B325497C2F87B4890057E1CA = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					B325498B2F87B48A0057E1CA = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = B325497C2F87B4890057E1CA;
+					};
+					B32549952F87B48A0057E1CA = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = B325497C2F87B4890057E1CA;
+					};
+				};
+			};
+			buildConfigurationList = B32549782F87B4890057E1CA /* Build configuration list for PBXProject "GemmaGarden" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B32549742F87B4890057E1CA;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B325497E2F87B4890057E1CA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B325497C2F87B4890057E1CA /* GemmaGarden */,
+				B325498B2F87B48A0057E1CA /* GemmaGardenTests */,
+				B32549952F87B48A0057E1CA /* GemmaGardenUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B325497B2F87B4890057E1CA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B32549D02F87B4C00057E1CA /* README.md in Resources */,
+				B32549872F87B48A0057E1CA /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B325498A2F87B48A0057E1CA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B32549942F87B48A0057E1CA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B32549792F87B4890057E1CA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B32549882F87B48A0057E1CA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B32549922F87B48A0057E1CA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B325498E2F87B48A0057E1CA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B325497C2F87B4890057E1CA /* GemmaGarden */;
+			targetProxy = B325498D2F87B48A0057E1CA /* PBXContainerItemProxy */;
+		};
+		B32549982F87B48A0057E1CA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B325497C2F87B4890057E1CA /* GemmaGarden */;
+			targetProxy = B32549972F87B48A0057E1CA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B325499E2F87B48A0057E1CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B325499F2F87B48A0057E1CA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		B32549A12F87B48A0057E1CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/llama.cpp/include",
+					"$(SRCROOT)/llama.cpp/ggml/include",
+					"$(SRCROOT)/llama.cpp/tools/mtmd",
+					"$(SRCROOT)/llama.cpp/common",
+				);
+				INFOPLIST_FILE = GemmaGarden/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "GemmaGarden needs camera access to photograph and analyze your plants.";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/llama-ios-output/lib",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.GemmaGarden;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				"SWIFT_OBJC_BRIDGING_HEADER[arch=*]" = "GemmaGarden/GemmaGarden-Bridging-Header.h";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				USE_HEADERMAP = NO;
+			};
+			name = Debug;
+		};
+		B32549A22F87B48A0057E1CA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/llama.cpp/include",
+					"$(SRCROOT)/llama.cpp/ggml/include",
+					"$(SRCROOT)/llama.cpp/tools/mtmd",
+					"$(SRCROOT)/llama.cpp/common",
+				);
+				INFOPLIST_FILE = GemmaGarden/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "GemmaGarden needs camera access to photograph and analyze your plants.";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/llama-ios-output/lib",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.GemmaGarden;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				"SWIFT_OBJC_BRIDGING_HEADER[arch=*]" = "GemmaGarden/GemmaGarden-Bridging-Header.h";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				USE_HEADERMAP = NO;
+			};
+			name = Release;
+		};
+		B32549A42F87B48A0057E1CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.GemmaGardenTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GemmaGarden.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GemmaGarden";
+			};
+			name = Debug;
+		};
+		B32549A52F87B48A0057E1CA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.GemmaGardenTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GemmaGarden.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GemmaGarden";
+			};
+			name = Release;
+		};
+		B32549A72F87B48A0057E1CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.GemmaGardenUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GemmaGarden;
+			};
+			name = Debug;
+		};
+		B32549A82F87B48A0057E1CA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.GemmaGardenUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GemmaGarden;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B32549782F87B4890057E1CA /* Build configuration list for PBXProject "GemmaGarden" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B325499E2F87B48A0057E1CA /* Debug */,
+				B325499F2F87B48A0057E1CA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B32549A02F87B48A0057E1CA /* Build configuration list for PBXNativeTarget "GemmaGarden" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B32549A12F87B48A0057E1CA /* Debug */,
+				B32549A22F87B48A0057E1CA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B32549A32F87B48A0057E1CA /* Build configuration list for PBXNativeTarget "GemmaGardenTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B32549A42F87B48A0057E1CA /* Debug */,
+				B32549A52F87B48A0057E1CA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B32549A62F87B48A0057E1CA /* Build configuration list for PBXNativeTarget "GemmaGardenUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B32549A72F87B48A0057E1CA /* Debug */,
+				B32549A82F87B48A0057E1CA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B32549752F87B4890057E1CA /* Project object */;
+}
